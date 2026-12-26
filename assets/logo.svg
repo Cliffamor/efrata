@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Logo GMIM Efrata Kanonang Wilayah Kawangkoan Dua">
+  <defs>
+    <path id="arcTop" d="M 40,200 A 160,160 0 0 1 360,200"/>
+    <path id="arcBot" d="M 16,200 A 184,184 0 0 0 384,200"/>
+    <clipPath id="innerClip"><circle cx="200" cy="200" r="146"/></clipPath>
+    <linearGradient id="glassSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFE6FF"/>
+      <stop offset="0.55" stop-color="#8FC9F2"/>
+      <stop offset="1" stop-color="#5E9FD6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF3A8"/>
+      <stop offset="1" stop-color="#F2B63C"/>
+    </radialGradient>
+  </defs>
+
+  <!-- cincin luar -->
+  <circle cx="200" cy="200" r="196" fill="#5A1878"/>
+  <circle cx="200" cy="200" r="146" fill="#FFFFFF"/>
+
+  <!-- teks melingkar -->
+  <text font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="31" fill="#FFFFFF" letter-spacing="2.5">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">GMIM EFRATA KANONANG</textPath>
+  </text>
+  <text font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" fill="#FFFFFF" letter-spacing="2">
+    <textPath href="#arcBot" startOffset="50%" text-anchor="middle">WILAYAH KAWANGKOAN DUA</textPath>
+  </text>
+  <!-- bintang pemisah -->
+  <g fill="#FFFFFF">
+    <g transform="translate(38,200)">
+      <circle r="4.2"/>
+      <g stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round">
+        <line x1="0" y1="-15" x2="0" y2="15"/><line x1="-15" y1="0" x2="15" y2="0"/>
+        <line x1="-10.6" y1="-10.6" x2="10.6" y2="10.6"/><line x1="-10.6" y1="10.6" x2="10.6" y2="-10.6"/>
+      </g>
+      <circle r="4.2"/>
+    </g>
+    <g transform="translate(362,200)">
+      <circle r="4.2"/>
+      <g stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round">
+        <line x1="0" y1="-15" x2="0" y2="15"/><line x1="-15" y1="0" x2="15" y2="0"/>
+        <line x1="-10.6" y1="-10.6" x2="10.6" y2="10.6"/><line x1="-10.6" y1="10.6" x2="10.6" y2="-10.6"/>
+      </g>
+      <circle r="4.2"/>
+    </g>
+  </g>
+
+  <g clip-path="url(#innerClip)">
+    <!-- atap gereja (segitiga besar) -->
+    <path d="M 34,352 L 200,98 L 366,352" fill="none" stroke="#111111" stroke-width="25" stroke-linejoin="round"/>
+    <!-- menara -->
+    <rect x="193" y="66" width="14" height="38" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+    <circle cx="200" cy="60" r="6.5" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+    <!-- atap samping kiri & kanan -->
+    <path d="M 52,336 L 116,274 L 168,336" fill="none" stroke="#111111" stroke-width="15" stroke-linejoin="round"/>
+    <path d="M 232,336 L 284,274 L 348,336" fill="none" stroke="#111111" stroke-width="15" stroke-linejoin="round"/>
+
+    <!-- jendela kaca utama -->
+    <path d="M 170,336 L 170,224 Q 170,178 200,152 Q 230,178 230,224 L 230,336 Z" fill="url(#glassSky)" stroke="#111111" stroke-width="4"/>
+    <g stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.4">
+      <line x1="170" y1="250" x2="230" y2="250"/>
+      <line x1="170" y1="282" x2="230" y2="282"/>
+      <line x1="184" y1="200" x2="184" y2="336"/>
+      <line x1="216" y1="200" x2="216" y2="336"/>
+      <line x1="200" y1="164" x2="200" y2="336"/>
+    </g>
+    <!-- burung merpati & sinar -->
+    <circle cx="200" cy="212" r="24" fill="url(#halo)"/>
+    <g stroke="#F6D45A" stroke-width="2" opacity="0.9">
+      <line x1="200" y1="182" x2="200" y2="172"/>
+      <line x1="178" y1="192" x2="171" y2="185"/>
+      <line x1="222" y1="192" x2="229" y2="185"/>
+    </g>
+    <path d="M 200,204 C 193,198 185,198 180,203 C 186,204 189,207 191,211 C 187,214 186,219 189,223 C 195,220 200,217 206,215 C 212,211 214,205 210,201 C 207,201 203,202 200,204 Z" fill="#FFFFFF" stroke="#8DA9C4" stroke-width="1"/>
+    <!-- tokoh -->
+    <path d="M 178,336 C 178,300 188,278 200,270 C 212,278 222,300 222,336 Z" fill="#C0452F"/>
+    <path d="M 172,336 C 176,300 184,280 196,272 L 190,336 Z" fill="#F2E3D0" opacity="0.95"/>
+    <circle cx="200" cy="262" r="11" fill="#E8C3A0"/>
+    <path d="M 189,258 C 190,248 196,244 200,244 C 204,244 210,248 211,258 C 208,252 204,250 200,250 C 196,250 192,252 189,258 Z" fill="#5B3A22"/>
+    <path d="M 182,296 C 188,290 194,288 200,290" fill="none" stroke="#F2E3D0" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 218,296 C 212,290 206,288 200,290" fill="none" stroke="#F2E3D0" stroke-width="4" stroke-linecap="round"/>
+    <!-- jendela kecil samping -->
+    <path d="M 96,318 Q 118,286 140,318 Z" fill="url(#glassSky)" stroke="#111111" stroke-width="3"/>
+    <path d="M 260,318 Q 282,286 304,318 Z" fill="url(#glassSky)" stroke="#111111" stroke-width="3"/>
+
+    <!-- medali GMIM di puncak atap -->
+    <circle cx="200" cy="122" r="22" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+    <circle cx="200" cy="122" r="16" fill="#F5E2BE"/>
+    <g stroke="#8A5A1E" stroke-width="1.8">
+      <line x1="200" y1="108" x2="200" y2="136"/>
+      <line x1="186" y1="122" x2="214" y2="122"/>
+      <line x1="190" y1="112" x2="210" y2="132"/>
+      <line x1="190" y1="132" x2="210" y2="112"/>
+    </g>
+    <ellipse cx="200" cy="122" rx="7" ry="5" fill="#2E5AA8" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="200" cy="122" r="2.6" fill="#FFFFFF"/>
+
+    <!-- burung kiri (garis) -->
+    <g transform="translate(76,132) scale(0.72)">
+      <path d="M 70,18 C 76,18 80,22 80,28 L 92,26 L 80,35 C 78,45 70,53 58,57 C 50,63 38,67 20,67 C 33,57 40,46 42,33 C 35,40 25,44 10,46 C 23,38 31,27 35,15 C 47,22 59,24 70,18 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M 44,36 C 54,45 68,48 82,45" fill="none" stroke="#111111" stroke-width="3.6" stroke-linecap="round"/>
+      <circle cx="76" cy="27" r="2.6" fill="#111111"/>
+    </g>
+    <!-- burung kanan (blok hitam) -->
+    <g transform="translate(324,132) scale(-0.72,0.72)">
+      <path d="M 70,18 C 76,18 80,22 80,28 L 92,26 L 80,35 C 78,45 70,53 58,57 C 50,63 38,67 20,67 C 33,57 40,46 42,33 C 35,40 25,44 10,46 C 23,38 31,27 35,15 C 47,22 59,24 70,18 Z" fill="#111111" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M 44,36 C 54,45 68,48 82,45" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="76" cy="27" r="2.6" fill="#FFFFFF"/>
+    </g>
+  </g>
+  <circle cx="200" cy="200" r="146" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="200" cy="200" r="196" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+</svg>
